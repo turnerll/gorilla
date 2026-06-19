@@ -10,7 +10,7 @@ openai==1.12.0
 pandas==2.2.0
 protobuf==4.25.3
 pymysql==1.1.0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 Requests==2.31.0
 simple-colors
 cryptography
